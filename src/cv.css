@@ -1,0 +1,38 @@
+:root { font: 100%/1.55 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #181818; }
+* { box-sizing: border-box; }
+body { margin: auto; padding: 0 1.5rem 4rem; max-width: 51rem; }
+a { color: inherit; text-underline-offset: .2em; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem 0; font-size: .9rem; }
+header { padding-top: 2.5rem; border-top: 2px solid; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; letter-spacing: -.06em; }
+.role { margin-top: .5rem; font-size: 1.15rem; }
+.education-item { margin-top: .35rem; }
+address { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin-top: .8rem; font-style: normal; font-size: .93rem; }
+section { margin-top: 2rem; }
+h2 { border-top: 1px solid #aaa; padding-top: .85rem; margin-bottom: .65rem; font-size: 1.25rem; letter-spacing: -.035em; }
+article { break-inside: avoid; scroll-margin-top: 2rem; }
+article + article { margin-top: 1.6rem; }
+article:target { outline: 1px solid #999; outline-offset: .65rem; }
+h3 { font-size: 1.05rem; margin-bottom: .25rem; }
+h3 span, .stack { font-weight: 400; font-size: .92rem; color: #474747; }
+.stack { margin-top: .4rem; }
+@page { size: A4; margin: 15mm 18mm; }
+@media print {
+  :root { font-size: 10.75pt; line-height: 1.36; }
+  body { max-width: none; padding: 0; }
+  nav { display: none; }
+  header { padding: 0; border: none; }
+  h1 { font-size: 32pt; }
+  .role { margin-top: .25rem; font-size: 13pt; }
+  address { margin-top: .55rem; font-size: 10pt; }
+  a { text-decoration: none; }
+  section { margin-top: 1.1rem; }
+  .education-item { margin-top: .15rem; }
+  h2 { padding-top: .6rem; margin-bottom: .45rem; font-size: 13.5pt; }
+  h3 { font-size: 11.5pt; margin-bottom: .2rem; }
+  h3 span, .stack { font-size: 10pt; }
+  .stack { margin-top: .2rem; }
+  article + article { margin-top: .92rem; }
+  article:target { outline: none; }
+}
